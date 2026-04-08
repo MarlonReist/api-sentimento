@@ -1,0 +1,363 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0d0e1a;
+  color: #e8e8f4;
+  font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2rem 1rem 4rem 1rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  background-color: #13152b;
+  border-radius: 18px;
+  border: 1px solid #2e3260;
+  padding: 2rem 2rem 2.5rem 2rem;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header-icon {
+  font-size: 2.4rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.header h1 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #a89ef8;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  color: #5a5a7a;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* EXEMPLOS */
+.examples-section {
+  margin-bottom: 1.5rem;
+}
+
+.examples-label {
+  font-size: 0.8rem;
+  color: #5a5a7a;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.examples-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn-example {
+  background-color: #1a1d35;
+  border: 1px solid #2e3260;
+  color: #8888aa;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.btn-example:hover {
+  background-color: #1f2240;
+  border-color: #6b5ef8;
+  color: #e8e8f4;
+}
+
+/* CAMPOS */
+.field-group {
+  margin-bottom: 1.25rem;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #8888aa;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.45rem;
+}
+
+.token-link {
+  color: #7f77dd;
+  font-size: 0.78rem;
+  text-decoration: none;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+  margin-left: auto;
+}
+
+.token-link:hover {
+  color: #a89ef8;
+  text-decoration: underline;
+}
+
+textarea,
+input[type="password"] {
+  width: 100%;
+  background-color: #1a1d35;
+  border: 1px solid #2e3260;
+  border-radius: 8px;
+  color: #e8e8f4;
+  font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  font-size: 0.92rem;
+  padding: 0.75rem 1rem;
+  transition: border-color 0.15s, background-color 0.15s;
+  outline: none;
+  resize: vertical;
+}
+
+textarea:focus,
+input[type="password"]:focus {
+  border-color: #6b5ef8;
+  background-color: #1f2240;
+}
+
+textarea::placeholder,
+input[type="password"]::placeholder {
+  color: #5a5a7a;
+}
+
+/* BOTÕES PRINCIPAIS */
+.actions-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+
+.btn {
+  padding: 0.72rem 1.4rem;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.15s, transform 0.1s;
+  outline: none;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  flex: 1;
+  background-color: #6b5ef8;
+  color: #ffffff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #7f77dd;
+}
+
+.btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background-color: #1a1d35;
+  color: #8888aa;
+  border: 1px solid #2e3260;
+}
+
+.btn-secondary:hover {
+  background-color: #1f2240;
+  color: #e8e8f4;
+  border-color: #6b5ef8;
+}
+
+/* STATUS */
+.status-msg {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #8888aa;
+  padding: 0.5rem 0 0.75rem 0;
+}
+
+/* RESULTADO */
+.result-card {
+  background-color: #1a1d35;
+  border: 1px solid #2e3260;
+  border-radius: 12px;
+  padding: 1.4rem 1.5rem;
+  margin-top: 0.25rem;
+  animation: fadeIn 0.3s ease;
+}
+
+.result-card.positive {
+  border-color: #5dcaa5;
+  background-color: #04342c;
+}
+
+.result-card.negative {
+  border-color: #f0997b;
+  background-color: #2a0e06;
+}
+
+.result-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.result-emoji {
+  font-size: 2.4rem;
+  flex-shrink: 0;
+}
+
+.result-info {
+  flex: 1;
+}
+
+.result-label-text {
+  font-size: 0.75rem;
+  color: #8888aa;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 2px;
+}
+
+.result-label {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #e8e8f4;
+}
+
+.result-score-box {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.result-score {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e8e8f4;
+}
+
+/* BARRA DE PROGRESSO */
+.progress-track {
+  height: 8px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background-color: #6b5ef8;
+  transition: width 0.6s ease;
+}
+
+.result-card.positive .progress-bar {
+  background-color: #5dcaa5;
+}
+
+.result-card.negative .progress-bar {
+  background-color: #f0997b;
+}
+
+.progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  color: #5a5a7a;
+}
+
+/* ERRO */
+.error-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background-color: #1e0a0a;
+  border: 1px solid #a32d2d;
+  border-radius: 8px;
+  padding: 0.9rem 1.1rem;
+  margin-top: 0.25rem;
+  animation: fadeIn 0.2s ease;
+}
+
+.error-icon {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.error-card p {
+  font-size: 0.88rem;
+  color: #f09595;
+  line-height: 1.5;
+}
+
+/* ANIMAÇÃO */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVO */
+@media (max-width: 480px) {
+  body {
+    padding: 1rem 0.75rem 3rem 0.75rem;
+  }
+
+  .container {
+    padding: 1.5rem 1.2rem 2rem 1.2rem;
+    border-radius: 14px;
+  }
+
+  .header h1 {
+    font-size: 1.35rem;
+  }
+
+  .actions-row {
+    flex-direction: column;
+  }
+
+  .result-header {
+    flex-wrap: wrap;
+  }
+
+  .result-score-box {
+    text-align: left;
+    margin-left: 3.4rem;
+  }
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classificador de Sentimento</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="header">
+      <div class="header-icon">🧠</div>
+      <h1>Classificador de Sentimento</h1>
+      <p class="subtitle">Powered by DistilBERT · Hugging Face</p>
+    </header>
+
+    <!-- Botões de exemplo -->
+    <div class="examples-section">
+      <p class="examples-label">Exemplos rápidos:</p>
+      <div class="examples-row">
+        <button class="btn-example" data-text="Amei demais esse produto! Superou todas as minhas expectativas, estou muito feliz com a compra.">😊 Positivo</button>
+        <button class="btn-example" data-text="Péssima experiência, fiquei muito decepcionado. Nunca mais compro nessa loja horrível.">😡 Negativo</button>
+      </div>
+    </div>
+
+    <!-- Textarea -->
+    <div class="field-group">
+      <label for="inputText">Texto para análise (português)</label>
+      <textarea id="inputText" placeholder="Digite um texto em português para analisar o sentimento..." rows="4"></textarea>
+    </div>
+
+    <!-- Token -->
+    <div class="field-group">
+      <label for="hfToken">
+        Token Hugging Face
+        <a href="https://huggingface.co/settings/tokens" target="_blank" class="token-link">→ Obter token grátis</a>
+      </label>
+      <input type="password" id="hfToken" placeholder="hf_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" autocomplete="off" />
+    </div>
+
+    <!-- Botões -->
+    <div class="actions-row">
+      <button id="btnAnalyze" class="btn btn-primary">
+        <span id="btnText">Analisar sentimento</span>
+      </button>
+      <button id="btnClear" class="btn btn-secondary">Limpar</button>
+    </div>
+
+    <!-- Status -->
+    <div id="statusMsg" class="status-msg" style="display:none;"></div>
+
+    <!-- Resultado -->
+    <div id="resultCard" class="result-card" style="display:none;">
+      <div class="result-header">
+        <span id="resultEmoji" class="result-emoji"></span>
+        <div class="result-info">
+          <p class="result-label-text">Sentimento detectado</p>
+          <p id="resultLabel" class="result-label"></p>
+        </div>
+        <div class="result-score-box">
+          <p class="result-label-text">Confiança</p>
+          <p id="resultScore" class="result-score"></p>
+        </div>
+      </div>
+      <div class="progress-wrapper">
+        <div class="progress-track">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+        <div class="progress-labels">
+          <span>0%</span>
+          <span>50%</span>
+          <span>100%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Erro -->
+    <div id="errorCard" class="error-card" style="display:none;">
+      <span class="error-icon">⚠️</span>
+      <p id="errorMsg"></p>
+    </div>
+
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
